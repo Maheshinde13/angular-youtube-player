@@ -1,0 +1,93 @@
+// Color variables
+$primary-bg: #121212;
+$secondary-bg: #1c1c1c;
+$primary-color: #0d6efd;
+$text-color: #fff;
+
+// App Header
+.app-header {
+  background-color: $primary-color;
+  color: $text-color;
+  padding: 1rem;
+  border-bottom: 3px solid $primary-color;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+
+  i {
+    font-size: 1.8rem;
+    color: $primary-color;
+  }
+
+  h1 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 1.6rem;
+  }
+}
+
+// Video Container
+.video-container {
+  background-color: $secondary-bg;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 900px;
+  margin: 2rem auto;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+
+  video {
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(13, 110, 253, 0.4);
+  }
+}
+
+// Controls
+.controls {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+
+  button {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+    transition: all 0.2s ease-in-out;
+
+    i {
+      font-size: 1.2rem;
+    }
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(13, 110, 253, 0.5);
+    }
+  }
+
+  label {
+    color: $text-color;
+    font-weight: 500;
+  }
+
+  select {
+    width: auto;
+    background-color: lighten($secondary-bg, 10%);
+    color: $text-color;
+    border: 1px solid $primary-color;
+    border-radius: 6px;
+    padding: 0.2rem 0.5rem;
+    font-size: 0.9rem;
+
+    option {
+      color: #a4a3a3;
+    }
+  }
+}
